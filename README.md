@@ -3,10 +3,10 @@ A command-line turn-based role-playing battle game. Players battle a random enem
 
 # Demo
 ### Start Game
-![Start Game](images/start.png)
+![Start Game](images/Start.png)
 
 ### Battle
-![Start Battle](images/startBattle.png)      ![Battle](images/battle.png)
+![Start Battle](images/startBattle.png)   ![Battle](images/battle.png)
 
 ### End Game
 ![Victory](images/victory.png)
