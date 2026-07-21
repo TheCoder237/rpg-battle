@@ -3,13 +3,13 @@ A command-line turn-based role-playing battle game. Players battle a random enem
 
 # Demo
 ### Start Game
-![Start Game]()
+![Start Game](images/start.png)
 
 ### Battle
-![Battle]()
+![Start Battle](images/startBattle.png)      ![Battle](images/battle.png)
 
 ### End Game
-![Victory]()
+![Victory](images/victory.png)
 
 ## About This Project
 I built this project to get more practice with Java and object-oriented programming. I wanted to build something larger that used multiple classes and different Java concepts together. As I worked on the project I kept adding features and improving the code to make it cleaner and easier to expand.
