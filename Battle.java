@@ -13,12 +13,10 @@ public class Battle {
     }
     public  void startBattle(){
         while (fighter1.isAlive() && fighter2.isAlive()){
-            System.out.println("____________________________");
-            fighter1.showStats();
-            fighter2.showStats();
-
+            display();
             System.out.println();
 
+            System.out.println("Choose an Action: ");
             System.out.println("1: Attack");
             System.out.println("2: Special Attack");
             System.out.println("3: Heal");
@@ -52,11 +50,39 @@ public class Battle {
                 }
             }
         }
-        System.out.println("===================" );
+        System.out.println("===============================");
         System.out.println("Battle Finished!");
         System.out.println(winner() + " Wins");
-        System.out.println("===================" );
+        System.out.println("===============================");
     }  
+
+    public void display(){
+        System.out.println("================================================");
+        System.out.println("                      BATTLE");
+        System.out.println("     -------------------------------------");
+        System.out.println("                A " + fighter2.name + " Appeared");
+        System.out.println("================================================");
+        System.out.println();
+        
+        System.out.printf("%-25s %s%n", fighter1.name, fighter2.name);
+        System.out.println();
+
+        System.out.printf(
+            "HP: %-10s %3d%%    HP: %-10s %3d%%%n",
+            fighter1.getHealthBar(),
+            fighter1.health,
+            fighter2.getHealthBar(),
+            fighter2.health
+        );
+        System.out.printf(
+            "MP: %-10s %3d%%    MP: %-10s %3d%%%n",
+            fighter1.getPotionBar(),
+            fighter1.potionLevel,
+            fighter2.getPotionBar(),
+            fighter2.potionLevel
+        );
+        System.out.println();
+    }
     public String winner(){
         if (fighter1.isAlive()){
             return fighter1.name;

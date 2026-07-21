@@ -14,12 +14,43 @@ public class Character {
     }
 
     public void showStats(){
-        System.out.println("____________________________");
-        System.out.println("Name: " + name);
-        System.out.println("Health: " + health + " / " + maxHealth);
+        System.out.println("-------------------------------");
+        System.out.println(name);
+        System.out.println("HP: " + health + "/" + maxHealth);
         System.out.println("Magic Potion: " + potionLevel + "%");
+        System.out.println("-------------------------------");
     }
 
+    public String getHealthBar(){
+        int bars = health * 10 / maxHealth;
+        String bar = "";
+
+        for(int i = 0; i < 10; i++){
+            if (i < bars){
+                bar += "█";
+            }
+            else{
+                bar += "░";
+            }
+        }
+        return bar;
+    }
+
+    public String getPotionBar(){
+        int bars = potionLevel / 10;
+
+        String bar = "";
+
+        for (int i = 0; i < 10; i++){
+            if(i < bars){
+                bar += "█";
+            }
+            else{
+                bar += "░";
+            }
+        }
+        return bar;
+    }
     public void attack(Character target){
         int damage = random.nextInt(10) + 1;
 
